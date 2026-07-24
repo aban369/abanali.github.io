@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database and testing caches
+*.db
+test_run_cache.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.venv/
+env/
+venv/
